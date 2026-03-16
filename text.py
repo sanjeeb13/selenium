@@ -225,4 +225,4 @@ for i, c in enumerate(coeffs):
 plt.tight_layout()
 plt.show()
 
-print("completed")
+print("successfully completed")
